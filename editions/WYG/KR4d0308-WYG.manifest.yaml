@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR4d0308/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0308/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 東山詩選
+  date: '2015-08-25 00:03:46.166297'
+  source:
+    repository: kanripo
+    path: KR4d0308
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0308_000-WYG.yaml, hash: 'sha256:e76167b95b3b7cdb3820af0845707e466f3aa3b24d65bd40fb133afcb00f738a'}
+  - {seq: 1, filename: KR4d0308_001-WYG.yaml, hash: 'sha256:3fcf0e199534d7c311df357229744315faee580749897d128e9c6990c66bc3fe'}
+  - {seq: 2, filename: KR4d0308_002-WYG.yaml, hash: 'sha256:c28503fe4837b85ad6d0eabd0219295887afede0cce8db1de00132882994ce6f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0308_000-WYG.markers.yaml, hash: 'sha256:6cd6f07077c41701711a2878454267d3a9415ff9d6bcc4f82b406dab087b5ae4'}
+  - {seq: 1, role: markers, filename: assets/KR4d0308_001-WYG.markers.yaml, hash: 'sha256:c6c3740ab1a041faf250bad73bd41a1733658104ddaa8e3ed933c9e1f0c88a7f'}
+  - {seq: 2, role: markers, filename: assets/KR4d0308_002-WYG.markers.yaml, hash: 'sha256:4af04ad5ea0ecc316b848bb4d5a320b1880e0ab568ee4f63bbe8eee16dc2433d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0308_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 430
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0308_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4617
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0308_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4548
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:1539f7914943bb428d15ab3fcb17c8bdacfbf7211b99f384551023054ebef7f9
