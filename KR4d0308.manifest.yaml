@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4d0308/v1
 canonical_location: https://kanripo.org/bkk/KR4d0308/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 東山詩選
   date: '2015-08-25 00:03:46.166297'
@@ -20,13 +20,13 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4d0308_000.yaml, hash: 'sha256:5dd96a3b033139104fde70c4652c2fb97cc3f08800183260cb9d1d7134ac8cc6'}
-  - {seq: 1, filename: KR4d0308_001.yaml, hash: 'sha256:3dc4621cbca419155724d42d101d2c419b9a30cf317ded21069e353914bd2542'}
-  - {seq: 2, filename: KR4d0308_002.yaml, hash: 'sha256:065e4cef3073714adbcc80bc75300bedc8afa450593bf60f54834aa5134dd27f'}
+  - {seq: 0, filename: KR4d0308_000.yaml, hash: 'sha256:6b174022bb61a59189e66a80a3390b89c6c096d0b793fe053c10486234600f83'}
+  - {seq: 1, filename: KR4d0308_001.yaml, hash: 'sha256:c8c7f15af09495b689ae4d5c14c75a611d9894117833fdd93ca0d179fabdedfa'}
+  - {seq: 2, filename: KR4d0308_002.yaml, hash: 'sha256:641f3387607b976c3c997f7391015b4337838113a49220645e695fd5d58996dd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0308_000.markers.yaml, hash: 'sha256:32ca252251758609d47c418da3ff71d962df0287377e394d2cc9f1d7d81157cc'}
-  - {seq: 1, role: markers, filename: assets/KR4d0308_001.markers.yaml, hash: 'sha256:3df0ef5821f91e32e947b04fb0a4ef3d557e79c7a6558da09faf7340e7253bb9'}
-  - {seq: 2, role: markers, filename: assets/KR4d0308_002.markers.yaml, hash: 'sha256:71eb96e97a0752840a38d1e095cb6643c2e15d6de52267ac2ccfa90f7a53a083'}
+  - {seq: 0, role: markers, filename: assets/KR4d0308_000.markers.yaml, hash: 'sha256:2852a8d2670fee0418ba086eb571002c6825b2f0639722ac38805e02199546b8'}
+  - {seq: 1, role: markers, filename: assets/KR4d0308_001.markers.yaml, hash: 'sha256:14fe0eb0ab9e82adb4cbb0d3173b7a664ed9e5605323ce9142785561bc25b3c0'}
+  - {seq: 2, role: markers, filename: assets/KR4d0308_002.markers.yaml, hash: 'sha256:7af37504a7af54953c298e26ab799b9b020c94877fee810cfe27c3de66838b31'}
 table_of_contents:
 - ref:
     seq: 0
@@ -58,4 +58,7 @@ table_of_contents:
   label: 卷下
   type: section
   level: 1
-hash: sha256:52945dafcc9a9b7a391e35ba20f942cb58d7cfb27e50129fbbe9e4ec87f1087f
+hash: sha256:2917f1404fa2d526fd79200ea9af6a3b09ef77f684191b4a6cd4b05b3a27f817
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
